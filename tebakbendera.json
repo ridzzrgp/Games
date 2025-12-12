@@ -1,0 +1,1242 @@
+[
+  {
+    "img": "https://flagcdn.com/w320/af.png",
+    "jawaban": "Afghanistan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ax.png",
+    "jawaban": "Aland Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/al.png",
+    "jawaban": "Albania",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/dz.png",
+    "jawaban": "Algeria",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/as.png",
+    "jawaban": "American Samoa",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ad.png",
+    "jawaban": "Andorra",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ao.png",
+    "jawaban": "Angola",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ai.png",
+    "jawaban": "Anguilla",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/aq.png",
+    "jawaban": "Antarctica",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ag.png",
+    "jawaban": "Antigua and Barbuda",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ar.png",
+    "jawaban": "Argentina",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/am.png",
+    "jawaban": "Armenia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/aw.png",
+    "jawaban": "Aruba",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/au.png",
+    "jawaban": "Australia",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/at.png",
+    "jawaban": "Austria",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/az.png",
+    "jawaban": "Azerbaijan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bs.png",
+    "jawaban": "Bahamas",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bh.png",
+    "jawaban": "Bahrain",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bd.png",
+    "jawaban": "Bangladesh",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bb.png",
+    "jawaban": "Barbados",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/by.png",
+    "jawaban": "Belarus",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/be.png",
+    "jawaban": "Belgium",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bz.png",
+    "jawaban": "Belize",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bj.png",
+    "jawaban": "Benin",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bm.png",
+    "jawaban": "Bermuda",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bt.png",
+    "jawaban": "Bhutan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bo.png",
+    "jawaban": "Bolivia",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bq.png",
+    "jawaban": "Caribbean Netherlands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ba.png",
+    "jawaban": "Bosnia and Herzegovina",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bw.png",
+    "jawaban": "Botswana",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bv.png",
+    "jawaban": "Bouvet Island",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/br.png",
+    "jawaban": "Brazil",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/io.png",
+    "jawaban": "British Indian Ocean Territory",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bn.png",
+    "jawaban": "Brunei",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bg.png",
+    "jawaban": "Bulgaria",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bf.png",
+    "jawaban": "Burkina Faso",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bi.png",
+    "jawaban": "Burundi",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kh.png",
+    "jawaban": "Cambodia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cm.png",
+    "jawaban": "Cameroon",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ca.png",
+    "jawaban": "Canada",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cv.png",
+    "jawaban": "Cape Verde",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ky.png",
+    "jawaban": "Cayman Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cf.png",
+    "jawaban": "Central African Republic",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/td.png",
+    "jawaban": "Chad",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cl.png",
+    "jawaban": "Chile",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cn.png",
+    "jawaban": "China",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cx.png",
+    "jawaban": "Christmas Island",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cc.png",
+    "jawaban": "Cocos Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/co.png",
+    "jawaban": "Colombia",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/km.png",
+    "jawaban": "Comoros",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cg.png",
+    "jawaban": "Congo",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cd.png",
+    "jawaban": "DR Congo",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ck.png",
+    "jawaban": "Cook Islands",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cr.png",
+    "jawaban": "Costa Rica",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ci.png",
+    "jawaban": "Cote d'Ivoire",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/hr.png",
+    "jawaban": "Croatia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cu.png",
+    "jawaban": "Cuba",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cw.png",
+    "jawaban": "Curaçao",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cy.png",
+    "jawaban": "Cyprus",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/cz.png",
+    "jawaban": "Czech Republic",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/dk.png",
+    "jawaban": "Denmark",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/dj.png",
+    "jawaban": "Djibouti",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/dm.png",
+    "jawaban": "Dominica",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/do.png",
+    "jawaban": "Dominican Republic",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ec.png",
+    "jawaban": "Ecuador",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/eg.png",
+    "jawaban": "Egypt",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sv.png",
+    "jawaban": "El Salvador",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gq.png",
+    "jawaban": "Equatorial Guinea",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/er.png",
+    "jawaban": "Eritrea",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ee.png",
+    "jawaban": "Estonia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sz.png",
+    "jawaban": "Eswatini",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/et.png",
+    "jawaban": "Ethiopia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fk.png",
+    "jawaban": "Falkland Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fo.png",
+    "jawaban": "Faroe Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fj.png",
+    "jawaban": "Fiji",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fi.png",
+    "jawaban": "Finland",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fr.png",
+    "jawaban": "France",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gf.png",
+    "jawaban": "French Guiana",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pf.png",
+    "jawaban": "French Polynesia",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tf.png",
+    "jawaban": "French Southern Territories",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ga.png",
+    "jawaban": "Gabon",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gm.png",
+    "jawaban": "Gambia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ge.png",
+    "jawaban": "Georgia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/de.png",
+    "jawaban": "Germany",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gh.png",
+    "jawaban": "Ghana",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gi.png",
+    "jawaban": "Gibraltar",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gr.png",
+    "jawaban": "Greece",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gl.png",
+    "jawaban": "Greenland",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gd.png",
+    "jawaban": "Grenada",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gp.png",
+    "jawaban": "Guadeloupe",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gu.png",
+    "jawaban": "Guam",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gt.png",
+    "jawaban": "Guatemala",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gg.png",
+    "jawaban": "Guernsey",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gn.png",
+    "jawaban": "Guinea",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gw.png",
+    "jawaban": "Guinea-Bissau",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gy.png",
+    "jawaban": "Guyana",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ht.png",
+    "jawaban": "Haiti",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/hm.png",
+    "jawaban": "Heard Island and McDonald Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/va.png",
+    "jawaban": "Vatican City",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/hn.png",
+    "jawaban": "Honduras",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/hk.png",
+    "jawaban": "Hong Kong",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/hu.png",
+    "jawaban": "Hungary",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/is.png",
+    "jawaban": "Iceland",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/in.png",
+    "jawaban": "India",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/id.png",
+    "jawaban": "Indonesia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ir.png",
+    "jawaban": "Iran",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/iq.png",
+    "jawaban": "Iraq",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ie.png",
+    "jawaban": "Ireland",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/im.png",
+    "jawaban": "Isle of Man",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/il.png",
+    "jawaban": "Israel",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/it.png",
+    "jawaban": "Italy",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/jm.png",
+    "jawaban": "Jamaica",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/jp.png",
+    "jawaban": "Japan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/je.png",
+    "jawaban": "Jersey",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/jo.png",
+    "jawaban": "Jordan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kz.png",
+    "jawaban": "Kazakhstan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ke.png",
+    "jawaban": "Kenya",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ki.png",
+    "jawaban": "Kiribati",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kp.png",
+    "jawaban": "North Korea",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kr.png",
+    "jawaban": "South Korea",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kw.png",
+    "jawaban": "Kuwait",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kg.png",
+    "jawaban": "Kyrgyzstan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/la.png",
+    "jawaban": "Laos",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lv.png",
+    "jawaban": "Latvia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lb.png",
+    "jawaban": "Lebanon",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ls.png",
+    "jawaban": "Lesotho",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lr.png",
+    "jawaban": "Liberia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ly.png",
+    "jawaban": "Libya",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/li.png",
+    "jawaban": "Liechtenstein",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lt.png",
+    "jawaban": "Lithuania",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lu.png",
+    "jawaban": "Luxembourg",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mo.png",
+    "jawaban": "Macau",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mg.png",
+    "jawaban": "Madagascar",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mw.png",
+    "jawaban": "Malawi",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/my.png",
+    "jawaban": "Malaysia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mv.png",
+    "jawaban": "Maldives",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ml.png",
+    "jawaban": "Mali",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mt.png",
+    "jawaban": "Malta",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mh.png",
+    "jawaban": "Marshall Islands",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mq.png",
+    "jawaban": "Martinique",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mr.png",
+    "jawaban": "Mauritania",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mu.png",
+    "jawaban": "Mauritius",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/yt.png",
+    "jawaban": "Mayotte",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mx.png",
+    "jawaban": "Mexico",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/fm.png",
+    "jawaban": "Micronesia",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/md.png",
+    "jawaban": "Moldova",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mc.png",
+    "jawaban": "Monaco",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mn.png",
+    "jawaban": "Mongolia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/me.png",
+    "jawaban": "Montenegro",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ms.png",
+    "jawaban": "Montserrat",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ma.png",
+    "jawaban": "Morocco",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mz.png",
+    "jawaban": "Mozambique",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mm.png",
+    "jawaban": "Myanmar",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/na.png",
+    "jawaban": "Namibia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nr.png",
+    "jawaban": "Nauru",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/np.png",
+    "jawaban": "Nepal",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nl.png",
+    "jawaban": "Netherlands",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nc.png",
+    "jawaban": "New Caledonia",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nz.png",
+    "jawaban": "New Zealand",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ni.png",
+    "jawaban": "Nicaragua",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ne.png",
+    "jawaban": "Niger",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ng.png",
+    "jawaban": "Nigeria",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nu.png",
+    "jawaban": "Niue",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/nf.png",
+    "jawaban": "Norfolk Island",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mk.png",
+    "jawaban": "North Macedonia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mp.png",
+    "jawaban": "Northern Mariana Islands",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/no.png",
+    "jawaban": "Norway",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/om.png",
+    "jawaban": "Oman",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pk.png",
+    "jawaban": "Pakistan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pw.png",
+    "jawaban": "Palau",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ps.png",
+    "jawaban": "Palestine",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pa.png",
+    "jawaban": "Panama",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pg.png",
+    "jawaban": "Papua New Guinea",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/py.png",
+    "jawaban": "Paraguay",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pe.png",
+    "jawaban": "Peru",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ph.png",
+    "jawaban": "Philippines",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pn.png",
+    "jawaban": "Pitcairn Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pl.png",
+    "jawaban": "Poland",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pt.png",
+    "jawaban": "Portugal",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pr.png",
+    "jawaban": "Puerto Rico",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/qa.png",
+    "jawaban": "Qatar",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/re.png",
+    "jawaban": "Réunion",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ro.png",
+    "jawaban": "Romania",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ru.png",
+    "jawaban": "Russia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/rw.png",
+    "jawaban": "Rwanda",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/bl.png",
+    "jawaban": "Saint Barthélemy",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sh.png",
+    "jawaban": "Saint Helena",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/kn.png",
+    "jawaban": "Saint Kitts and Nevis",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lc.png",
+    "jawaban": "Saint Lucia",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/mf.png",
+    "jawaban": "Saint Martin",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/pm.png",
+    "jawaban": "Saint Pierre and Miquelon",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/vc.png",
+    "jawaban": "Saint Vincent",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ws.png",
+    "jawaban": "Samoa",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sm.png",
+    "jawaban": "San Marino",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/st.png",
+    "jawaban": "São Tomé and Príncipe",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sa.png",
+    "jawaban": "Saudi Arabia",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sn.png",
+    "jawaban": "Senegal",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/rs.png",
+    "jawaban": "Serbia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sc.png",
+    "jawaban": "Seychelles",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sl.png",
+    "jawaban": "Sierra Leone",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sg.png",
+    "jawaban": "Singapore",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sx.png",
+    "jawaban": "Sint Maarten",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sk.png",
+    "jawaban": "Slovakia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/si.png",
+    "jawaban": "Slovenia",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sb.png",
+    "jawaban": "Solomon Islands",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/so.png",
+    "jawaban": "Somalia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/za.png",
+    "jawaban": "South Africa",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gs.png",
+    "jawaban": "South Georgia",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ss.png",
+    "jawaban": "South Sudan",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/es.png",
+    "jawaban": "Spain",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/lk.png",
+    "jawaban": "Sri Lanka",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sd.png",
+    "jawaban": "Sudan",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sr.png",
+    "jawaban": "Suriname",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/se.png",
+    "jawaban": "Sweden",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ch.png",
+    "jawaban": "Switzerland",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/sy.png",
+    "jawaban": "Syria",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tw.png",
+    "jawaban": "Taiwan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tj.png",
+    "jawaban": "Tajikistan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tz.png",
+    "jawaban": "Tanzania",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/th.png",
+    "jawaban": "Thailand",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tl.png",
+    "jawaban": "Timor-Leste",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tg.png",
+    "jawaban": "Togo",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tk.png",
+    "jawaban": "Tokelau",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/to.png",
+    "jawaban": "Tonga",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tt.png",
+    "jawaban": "Trinidad and Tobago",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tn.png",
+    "jawaban": "Tunisia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tr.png",
+    "jawaban": "Turkey",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tm.png",
+    "jawaban": "Turkmenistan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tc.png",
+    "jawaban": "Turks and Caicos",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/tv.png",
+    "jawaban": "Tuvalu",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ug.png",
+    "jawaban": "Uganda",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ua.png",
+    "jawaban": "Ukraine",
+    "region": "Eropa"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ae.png",
+    "jawaban": "United Arab Emirates",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/gb.png",
+    "jawaban": "United Kingdom",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/us.png",
+    "jawaban": "United States",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/um.png",
+    "jawaban": "US Minor Outlying Islands",
+    "region": "Lainnya"
+  },
+  {
+    "img": "https://flagcdn.com/w320/uy.png",
+    "jawaban": "Uruguay",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/uz.png",
+    "jawaban": "Uzbekistan",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/vu.png",
+    "jawaban": "Vanuatu",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ve.png",
+    "jawaban": "Venezuela",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/vn.png",
+    "jawaban": "Vietnam",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/vg.png",
+    "jawaban": "British Virgin Islands",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/vi.png",
+    "jawaban": "US Virgin Islands",
+    "region": "Amerika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/wf.png",
+    "jawaban": "Wallis and Futuna",
+    "region": "Oseania"
+  },
+  {
+    "img": "https://flagcdn.com/w320/eh.png",
+    "jawaban": "Western Sahara",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/ye.png",
+    "jawaban": "Yemen",
+    "region": "Asia"
+  },
+  {
+    "img": "https://flagcdn.com/w320/zm.png",
+    "jawaban": "Zambia",
+    "region": "Afrika"
+  },
+  {
+    "img": "https://flagcdn.com/w320/zw.png",
+    "jawaban": "Zimbabwe",
+    "region": "Afrika"
+  }
+]
